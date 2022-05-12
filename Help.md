@@ -1,7 +1,18 @@
 # Index
+-[最初に](#最初に)
 - [OBSなどに映す方法](#OBSなどに映す方法)
 - [使用方法](#使用方法)
 - [不具合やバグの報告](#不具合やバグの報告)
+
+
+# 最初に
+ヘルプへのアクセスありがとうございます！  
+歌配信などにご活用ください！  
+使用した際に報告してくださったら喜びます。  
+
+TwitterやYouTubeの登録などお待ちしております！ 
+* [Twitter](https://twitter.com/home?lang=ja)
+* [Youtube](https://www.youtube.com/channel/UCJma8E8jVnnRXyURYcIUNAg)
 
 
 # OBSなどに映す方法
@@ -49,5 +60,5 @@ https://ohno-tk.github.io/Tool_SongList/
 
 
 # 不具合やバグの報告
-[Twitter](https://twitter.com/OhnoToka)で連絡または
-[Issues](https://github.com/Ohno-Tk/Tool_SongList/issues)書き込みお願いします。
+* [Twitter](https://twitter.com/OhnoToka)で連絡
+* [Issues](https://github.com/Ohno-Tk/Tool_SongList/issues)書き込みお願いします。
