@@ -8,6 +8,7 @@ Welcome to the Tool_SongList wiki!
 # [ヘルプ](https://github.com/Ohno-Tk/Tool_SongList/wiki/Help)
 
 # ReleaseNote
+* [ReleaseNote v1.0.0](https://github.com/Ohno-Tk/Tool_SongList/releases/tag/v1.0.0)
 
 # 参考にしたサイト
 * [jQueryで要素の表示・非表示を切り替える方法について](https://qiita.com/sanogemaru/items/faf1821ae09820e30ce8)
