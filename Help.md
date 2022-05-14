@@ -11,8 +11,8 @@
 使用した際に報告してくださったら喜びます。  
 
 TwitterやYouTubeの登録などお待ちしております！ 
-* [Twitter](https://twitter.com/home?lang=ja)
-* [Youtube](https://www.youtube.com/channel/UCJma8E8jVnnRXyURYcIUNAg)
+* [Twitter：大野 柊華/Ohno Toka](https://twitter.com/OhnoToka)
+* [Youtubeチャンネル](https://www.youtube.com/channel/UCJma8E8jVnnRXyURYcIUNAg)
 
 
 # OBSなどに映す方法
