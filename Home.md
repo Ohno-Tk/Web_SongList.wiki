@@ -8,6 +8,7 @@ Welcome to the Tool_SongList wiki!
 # [ヘルプ](https://github.com/Ohno-Tk/Tool_SongList/wiki/Help)
 
 # ReleaseNote
+* [ReleaseNote v1.1](https://github.com/Ohno-Tk/Tool_SongList/releases/tag/v1.1)
 * [ReleaseNote v1.0.0](https://github.com/Ohno-Tk/Tool_SongList/releases/tag/v1.0.0)
 
 # 参考にしたサイト
