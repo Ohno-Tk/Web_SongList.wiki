@@ -10,10 +10,6 @@
 歌配信などにご活用ください！  
 使用した際に報告してくださったら喜びます。  
 
-TwitterやYouTubeの登録などお待ちしております！ 
-* [Twitter：大野 柊華/Ohno Toka](https://twitter.com/OhnoToka)
-* [Youtubeチャンネル](https://www.youtube.com/channel/UCJma8E8jVnnRXyURYcIUNAg)
-
 
 # OBSなどに映す方法
 1. アクセス  
